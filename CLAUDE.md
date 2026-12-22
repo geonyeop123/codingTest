@@ -6,6 +6,7 @@
 
 - `백준/<티어>/<번호>. <제목>/` — BaekjoonHub 확장이 제출 성공 시 자동 커밋·푸시한다. `README.md`(문제 설명, 분류, 성능)와 풀이 파일(`.java`/`.py`)이 들어 있다.
   - 디렉터리·파일명의 공백은 일반 공백이 아니라 U+2005(FOUR-PER-EM SPACE)다. 경로를 직접 타이핑하지 말고 `find`/`git show --name-only` 결과를 그대로 쓴다.
+- `리뷰/<번호>. <제목>.md` — `review-solution` 스킬이 남기는 풀이 리뷰. 프론트매터의 `commit`으로 리뷰 여부를 판단한다.
 - `src/Main.java` — 문제를 풀 때 쓰는 작업 공간.
 - 풀이 커밋은 GitHub에 먼저 올라가므로, 최근 풀이를 볼 때는 항상 `git pull --ff-only` 부터 한다.
 - 언어: Java 21, Python 3.
